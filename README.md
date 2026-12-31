@@ -37,6 +37,7 @@ Hetero atoms (ligands, cofactors, metal ions) can be added as extra nodes with
 | `1BBB.pdb1` | example input: hemoglobin, biological assembly              |
 | `nodes.txt` | example hetero-atom list for `-a` (four heme atoms)         |
 | `README.md` | this file                                                   |
+| `LICENSE`   | MIT License                                                 |
 
 No other libraries are needed. Spectra and Eigen are header-only and come with
 the code.
@@ -233,3 +234,9 @@ Models are recognized from `MODEL`/`ENDMDL` records in PDB files and from
 
 The MPL2 text is at <https://mozilla.org/MPL/2.0/>. Both libraries are
 included so the project builds without extra downloads.
+
+## License
+
+The fanm code is released under the [MIT License](LICENSE). The bundled
+Eigen and Spectra libraries keep their own license, the MPL2 (see
+[Third-party code](#third-party-code)).

@@ -1,0 +1,28 @@
+# Build outputs
+a.out
+fanm
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+
+# Program outputs
+*_eigenval.txt
+*_eigenvec*.txt
+*_nodes.txt
+*_hessian.txt
+*_cv.txt
+eigenval.txt
+eigenvec.txt
+
+# Visual Studio / editors
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+~AutoRecover.*
+.vscode/
+.idea/
